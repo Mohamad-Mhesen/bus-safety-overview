@@ -20,6 +20,19 @@ Every bus has many dates that must not be missed: the annual test, insurance, br
 - **Works with the officer's own files:** loads Excel and PDF, shows every change before saving it, and exports back to Excel.
 - **Follows the rules of the job:** for example, the winter check appears only in its season, and renewing the test also moves the brake date.
 
+## Screens
+
+<table>
+<tr>
+<td align="center"><img src="screens/home.png" width="200" alt="Home screen with the buses that need attention"><br>What needs attention</td>
+<td align="center"><img src="screens/buses.png" width="200" alt="List of all buses, each allowed or not allowed to travel"><br>All buses</td>
+<td align="center"><img src="screens/bus.png" width="200" alt="One bus with its dates"><br>One bus and its dates</td>
+<td align="center"><img src="screens/inspection.png" width="200" alt="Inspection checklist"><br>Inspection checklist</td>
+</tr>
+</table>
+
+All buses, drivers and dates in these pictures are invented.
+
 ## Privacy
 
 - There is no server and no account: the data is stored on the phone.
@@ -45,6 +58,8 @@ Flutter, for Android and iPhone. The interface is in Hebrew, laid out from right
 - **خصوصية:** ما في سيرفر ولا حساب. البيانات محفوظة على التلفون، والتطبيق بفتح بالبصمة أو الوجه أو الرمز.
 
 مبني بـ Flutter لأندرويد وآيفون، وواجهته بالعبري.
+
+كل الباصات والسائقين والتواريخ في الصور وهمية.
 
 هاي الصفحة شرح عام عن المشروع، والكود الأساسي خاص وغير منشور.
 
