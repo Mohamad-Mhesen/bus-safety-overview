@@ -24,10 +24,12 @@ Every bus has many dates that must not be missed: the annual test, insurance, br
 
 <table>
 <tr>
-<td align="center"><img src="screens/home.png" width="200" alt="Home screen with the buses that need attention"><br>What needs attention</td>
-<td align="center"><img src="screens/buses.png" width="200" alt="List of all buses, each allowed or not allowed to travel"><br>All buses</td>
-<td align="center"><img src="screens/bus.png" width="200" alt="One bus with its dates"><br>One bus and its dates</td>
-<td align="center"><img src="screens/inspection.png" width="200" alt="Inspection checklist"><br>Inspection checklist</td>
+<td align="center" width="50%"><img src="screens/home.png" width="260" alt="Home screen with the buses that need attention"><br>What needs attention</td>
+<td align="center" width="50%"><img src="screens/buses.png" width="260" alt="List of all buses, each allowed or not allowed to travel"><br>All buses</td>
+</tr>
+<tr>
+<td align="center" width="50%"><img src="screens/bus.png" width="260" alt="One bus with its dates"><br>One bus and its dates</td>
+<td align="center" width="50%"><img src="screens/inspection.png" width="260" alt="Inspection checklist"><br>Inspection checklist</td>
 </tr>
 </table>
 
